@@ -5,11 +5,9 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
-  vite: 8.4.1
+  vite: ^8
   '@cloudflare/vite-plugin': 1.70.2
-  form-data: 4.0.6
-  tinyexec: 1.4.0
-  ws: 8.23.1
+  ws: ^8.23.1
 
 importers:
 
@@ -128,7 +126,7 @@ packages:
   '@astrojs/vite-plugin-astro@0.1.4':
     resolution: {integrity: sha512-NK02i7b3rfY1PHQupUegdoofU/7FBCkUXC9d7yYr8Q6sWTR632YHZEAGPgTgyUrC3nnrewxClx+yCnF8Vt1t/w==}
     peerDependencies:
-      vite: 8.4.1
+      vite: ^8
 
   '@babel/helper-string-parser@7.29.14':
     resolution: {integrity: sha512-CXvKMFvM80ihI7Vox9jb+kQjnyjESQNPM+vB7U0Zz6TWuZA+Z/FL0QPMH300h33qJtIx+REeBhXqWOPW48TcAQ==}
@@ -234,7 +232,7 @@ packages:
   '@cloudflare/vite-plugin@1.70.2':
     resolution: {integrity: sha512-8bxssxmIrhB2279SyOY6BsmgR5BDVy58qcIeOzxJxPPyMXxm0VNPvh43SgNDM81DZtJQ7gDOoVssdbY4uojYSg==}
     peerDependencies:
-      vite: 8.4.1
+      vite: ^8
       wrangler: ^4.168.0
 
   '@cloudflare/workerd-darwin-64@1.20261123.1':
@@ -1726,7 +1724,7 @@ packages:
   vitefu@1.1.4:
     resolution: {integrity: sha512-qbEIDswfXH3x3IYRMScl/bf1AVW0dn7Z8qkr7g7nohkusfuC7tcFa7t5EoTOz60AunosLM9sDrDjHxsX+Up+CQ==}
     peerDependencies:
-      vite: 8.4.1
+      vite: ^8
     peerDependenciesMeta:
       vite:
         optional: true
